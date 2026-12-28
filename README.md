@@ -11,8 +11,8 @@
 
 ## 下载
 
-- [安装版](https://github.com/ReQiLM/HexRank-2.1.5/releases/download/2.1.5/HexRank-Setup-2.1.5.exe)
-- [便携版](https://github.com/ReQiLM/HexRank-2.1.5/releases/download/2.1.5/HexRank-Portable-2.1.5.zip)
+- [官网下载](https://reqilm.github.io/#download)
+- [GitHub 最新发布](https://github.com/ReQiLM/HexRank/releases/latest)
 
 ## 使用
 
